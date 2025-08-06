@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/pyDTU.iml" filepath="$PROJECT_DIR$/.idea/pyDTU.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/DTU.iml" filepath="$PROJECT_DIR$/.idea/DTU.iml" />
     </modules>
   </component>
 </project>

@@ -1,0 +1,7 @@
+# Modbus RTU模块依赖
+
+# 串口通信（可选）
+pyserial>=3.5
+
+# 类型提示支持（Python < 3.9）
+typing-extensions>=4.0.0 
