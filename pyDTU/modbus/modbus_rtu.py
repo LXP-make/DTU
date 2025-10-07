@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
 Modbus RTU协议解析工具
 提供数据帧编码/解码功能

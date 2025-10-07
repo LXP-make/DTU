@@ -8,7 +8,7 @@ Modbus RTU综合测试脚本
 import sys
 import os
 
-# 添加当前目录到路径
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from modbus_rtu import ModbusRTU, FunctionCode, ExceptionCode

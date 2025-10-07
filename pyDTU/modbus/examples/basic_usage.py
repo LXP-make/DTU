@@ -8,10 +8,19 @@ Modbus RTU基本使用示例
 import sys
 import os
 
-# 添加父目录到路径，以便导入modbus_rtu模块
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from modbus_rtu import ModbusRTU, FunctionCode
+current_dir = os.path.dirname(os.path.abspath(__file__))
+modbus_dir = os.path.join(current_dir, '..')
+sys.path.append(modbus_dir)
+
+try:
+    from modbus_rtu import ModbusRTU, FunctionCode
+except ImportError as e:
+    print(f"导入失败: {e}")
+    print("请确认 modbus_rtu.py 是否存在于上级目录中。")
+    sys.exit(1)
+
+
 
 
 def main():

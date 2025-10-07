@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
 Modbus RTU协议模块
 提供Modbus RTU协议的编码/解码功能

@@ -11,10 +11,19 @@ import time
 import threading
 from typing import Optional
 
-# 添加父目录到路径，以便导入modbus_rtu模块
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from modbus_rtu import ModbusRTU, FunctionCode
+current_dir = os.path.dirname(os.path.abspath(__file__))
+parent_dir = os.path.dirname(current_dir)
+sys.path.insert(0, parent_dir)
+modbus_rtu_path = os.path.join(parent_dir, "modbus_rtu.py")
+if not os.path.exists(modbus_rtu_path):
+    raise FileNotFoundError(f"缺少必要的modbus_rtu.py文件，请确认其存在于 {parent_dir}")
+
+try:
+    from modbus_rtu import ModbusRTU, FunctionCode
+except ImportError as e:
+    print(f"导入错误: {e}")
+    raise
 
 
 class ModbusSerialClient:

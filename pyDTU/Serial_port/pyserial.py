@@ -4,7 +4,7 @@ import time
 def test_serial_communication():
     try:
         # 打开串行端口
-        ser = serial.Serial('/dev/ttyUSB0', 9600)  # 替换为你的串行端口名称和波特率
+        ser = serial.Serial('/dev/ttyUSB0', 9600)  # 串行端口名称和波特率
         print("串口已打开")
 
         # 发送数据
