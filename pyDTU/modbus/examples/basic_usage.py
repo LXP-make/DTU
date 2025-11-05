@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Modbus RTU基本使用示例
-演示如何使用ModbusRTU类进行编码和解码
+如何使用ModbusRTU类进行编码和解码
 """
 
 import sys

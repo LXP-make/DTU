@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 Modbus RTU串口通信示例
-演示如何通过串口与Modbus设备通信
+如何通过串口与Modbus设备通信
 """
 
 import sys
