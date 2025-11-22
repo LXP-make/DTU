@@ -11,7 +11,7 @@ import os
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from modbus_rtu import ModbusRTU, FunctionCode, ExceptionCode
+from modbus.modbus_rtu import ModbusRTU, FunctionCode, ExceptionCode
 
 
 def test_crc_calculation():
